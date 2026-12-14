@@ -5,6 +5,14 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+
+- Dropped Python 3.9 (end-of-life; current GitHub `ubuntu-latest` runners
+  no longer provide it). `requires-python` is now `>=3.10` and the CI matrix
+  covers 3.10-3.13 (3.13 added).
+
 ## [2.0.0] - 2026-10-23
 
 Predictable ZIP/TAR backups with a manifest and SHA-256 checksums; one command,

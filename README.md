@@ -1,7 +1,7 @@
 # QuickBackup
 
 [![CI](https://github.com/devilnevecry/QuickBackup/actions/workflows/ci.yml/badge.svg)](https://github.com/devilnevecry/QuickBackup/actions/workflows/ci.yml)
-![Python](https://img.shields.io/badge/python-3.9%2B-blue)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Version](https://img.shields.io/github/v/tag/devilnevecry/QuickBackup?label=version&sort=semver)
 ![License](https://img.shields.io/badge/license-GPL--3.0-green)
 
@@ -31,7 +31,7 @@ quickbackup ~/Documents ~/Projects/api -d /mnt/backups --exclude '*.tmp' --keep 
 
 ## Установка
 
-Нужен Python 3.9+.
+Нужен Python 3.10+.
 
 ```bash
 git clone https://github.com/devilnevecry/QuickBackup.git
